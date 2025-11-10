@@ -28,7 +28,7 @@ def setup_gui():
     return root, status_label
 
 def update_gui(status_label, state):
-    """change label text and color based on LED state"""
+  
     if state == "on":
         status_label.config(text="LED Status: ON", bg="green")
     elif state == "off":
